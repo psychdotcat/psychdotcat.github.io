@@ -1,3 +1,7 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+
+# Written by make-pages.js on every build. therapy.cat serves this same
+# file, and its pages are listed under their psych.cat addresses.
+Sitemap: https://psych.cat/sitemap.xml
